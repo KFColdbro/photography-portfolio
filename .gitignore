@@ -1,0 +1,6 @@
+originals/
+node_modules/
+compress.js
+*.tmp
+.DS_Store
+Thumbs.db
